@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact / Form - HTML Multipage Project</title>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="topics.html">Topics</a> |
+    <a href="examples.html">Examples</a> |
+    <a href="forms.html">Contact / Form</a> |
+    <a href="gallery.html">Gallery</a>
+  </nav>
+
+  <main>
+    <h1>Contact Us</h1>
+    <p>Simple HTML form. (Yahan backend nahi hai — data submit karne par URL par query params dikhenge.)</p>
+
+    <form action="" method="get">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Aapka naam" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="aap@example.com" required><br><br>
+
+      <label for="subject">Subject:</label><br>
+      <input type="text" id="subject" name="subject" placeholder="Subject"><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="6" cols="40" placeholder="Apna message yahan likhen"></textarea><br><br>
+
+      <button type="submit">Send</button>
+    </form>
+
+    <h2>Form Notes</h2>
+    <ul>
+      <li><code>action=""</code> — abhi backend nahi, isliye empty. Aap future me URL daal sakte hain.</li>
+      <li><code>method="get"</code> — GET shows fields in URL; agar backend ho to POST use karein.</li>
+    </ul>
+  </main>
+</body>
+</html>

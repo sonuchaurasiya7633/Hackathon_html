@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Examples - Lists & Tables</title>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="topics.html">Topics</a> |
+    <a href="examples.html">Examples</a> |
+    <a href="forms.html">Contact / Form</a> |
+    <a href="gallery.html">Gallery</a>
+  </nav>
+
+  <section>
+    <h1>Nested Lists</h1>
+    <p>Example of unordered list with nested ordered list:</p>
+    <ul>
+      <li>Front-end
+        <ol>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ol>
+      </li>
+      <li>Back-end
+        <ol>
+          <li>Node.js</li>
+          <li>Express</li>
+          <li>Databases</li>
+        </ol>
+      </li>
+    </ul>
+
+    <h1>Tables</h1>
+    <p>Simple table with header and rows. (Semantically use &lt;th&gt; for headers.)</p>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Topic</th>
+          <th>Type</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HTML</td>
+          <td>Front-end</td>
+          <td>Structure of web pages</td>
+        </tr>
+        <tr>
+          <td>Forms</td>
+          <td>Input</td>
+          <td>Collect user data</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Nested list inside a table cell</h2>
+    <table border="1">
+      <tr>
+        <th>Feature</th>
+        <th>Details</th>
+      </tr>
+      <tr>
+        <td>Course Content</td>
+        <td>
+          <ul>
+            <li>Basics
+              <ul>
+                <li>Tags</li>
+                <li>Attributes</li>
+              </ul>
+            </li>
+            <li>Advanced</li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+  </section>
+</body>
+</html>
